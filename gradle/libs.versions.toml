@@ -1,4 +1,6 @@
 [versions]
+kotlinxSerializationJson = "1.8.0"
+navigationCompose = "2.9.2"
 agp = "8.11.2"
 android-compileSdk = "36"
 android-minSdk = "24"
@@ -17,6 +19,7 @@ koin = "4.1.1"
 
 
 [libraries]
+navigation-compose = { module = "org.jetbrains.androidx.navigation:navigation-compose", version.ref = "navigationCompose" }
 kotlin-test = { module = "org.jetbrains.kotlin:kotlin-test", version.ref = "kotlin" }
 kotlin-testJunit = { module = "org.jetbrains.kotlin:kotlin-test-junit", version.ref = "kotlin" }
 junit = { module = "junit:junit", version.ref = "junit" }
@@ -47,3 +50,4 @@ androidLibrary = { id = "com.android.library", version.ref = "agp" }
 composeMultiplatform = { id = "org.jetbrains.compose", version.ref = "composeMultiplatform" }
 composeCompiler = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
 kotlinMultiplatform = { id = "org.jetbrains.kotlin.multiplatform", version.ref = "kotlin" }
+kotlinSerialization = {id= "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin"}

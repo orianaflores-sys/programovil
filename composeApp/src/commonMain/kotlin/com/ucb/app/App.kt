@@ -16,6 +16,7 @@ import com.ucb.app.counter.presentation.viewmodel.CounterViewModel
 import com.ucb.app.detail.presentation.screen.DetailScreen
 import com.ucb.app.increment.presentation.screen.IncrementScreen
 import com.ucb.app.increment.presentation.viewmodel.IncrementViewModel
+import com.ucb.app.navigation.AppNavHost
 import com.ucb.app.nm.login.presentation.screen.LoginScreen
 import com.ucb.app.product_detail.presentation.screen.ProductDetailScreen
 import com.ucb.app.signin.presentation.screen.SigninScreen
@@ -25,9 +26,8 @@ import com.ucb.app.signin.presentation.screen.SigninScreen
 @Preview
 fun App() {
     val snackbarHostState = remember { SnackbarHostState() }
-    MaterialTheme(
-        //colorScheme = darkColorScheme()
-    ) {
+    MaterialTheme{
+        AppNavHost()
         Scaffold(
             contentWindowInsets = WindowInsets.safeDrawing,
             snackbarHost = { SnackbarHost(snackbarHostState) }

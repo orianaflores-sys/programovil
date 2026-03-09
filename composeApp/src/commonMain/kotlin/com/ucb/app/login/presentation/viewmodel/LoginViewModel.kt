@@ -2,13 +2,16 @@ package com.ucb.app.login.presentation.viewmodel
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
+import com.ucb.app.login.domain.usercase.DoLoginUseCase
 import com.ucb.app.login.presentation.state.LoginEffect
 import com.ucb.app.login.presentation.state.LoginEvent
 import kotlinx.coroutines.flow.MutableSharedFlow
 import kotlinx.coroutines.flow.asSharedFlow
 import kotlinx.coroutines.launch
 
-class LoginViewModel: ViewModel() {
+class LoginViewModel( val doLoginUseCase: DoLoginUseCase
+): ViewModel() {
+
 
     //mutable  observable (state)
 
